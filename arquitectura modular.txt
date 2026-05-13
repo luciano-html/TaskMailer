@@ -1,0 +1,18 @@
+modules/
+│
+├── auth/
+│   ├── auth.controller.js
+│   ├── auth.service.js
+│   ├── auth.routes.js
+│   └── auth.model.js
+│
+├── users/
+│   ├── user.controller.js
+│   ├── user.service.js
+│   └── user.model.js
+│
+└── tasks/
+    ├── task.controller.js
+    ├── task.service.js
+    ├── task.model.js
+    └── task.routes.js
